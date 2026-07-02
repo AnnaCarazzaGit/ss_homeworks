@@ -43,4 +43,3 @@ STM32 exercises (STM32CubeIDE, NUCLEO-F401RE board) for an embedded systems and 
 
 - `Drivers/` (CMSIS, HAL) is not included — vendor code regenerated automatically by STM32CubeIDE from each project's `.ioc` file.
 - `Debug/`/`Release/` build output is excluded via `.gitignore`.
-- Some original project archives were exported as `.zip` files without the extension (e.g. `homework2.2`, `project4.3a`); they've been extracted into the current folder structure.
